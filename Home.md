@@ -46,4 +46,6 @@ maxClientCnxns=60
 # Set to "0" to disable auto purge feature
 #autopurge.purgeInterval=1
 
-=>
+=> ./bin/zkServer.sh status conf/zoo.cfg {status, start, stop}
+
+=> ./bin/zkCli.sh -server localhost:2181
