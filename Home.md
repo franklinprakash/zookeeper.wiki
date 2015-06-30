@@ -6,7 +6,7 @@ ZOOKEEPER
 => Extract and keep it in particular folder.
 
 Configuration (Multi server - Ensemble mode)
-=============
+============================================
 => Copy conf/zoo_sample.cfg to conf/zoo.cfg
 
 # The number of milliseconds of each tick
